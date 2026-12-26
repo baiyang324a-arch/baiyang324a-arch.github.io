@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://baiyang324a-arch.github.io/sitemap.xml
